@@ -1,12 +1,19 @@
-# Don't commit state - big no-no!
-terraform.tfstate*
-.terraform.lock.hcl
+# State and plans
+*.tfstate
+*.tfstate.*
+*.tfplan
 
-# Don't commit private variable values
-terraform.tfvars
+# Private values
+*.tfvars
 
-# Don't commit provider executables
+# Provider downloads and local binaries
 .terraform/
+terraform.exe
 
-# Don't commit key material - also big no-no!
-id_rsa*
+# Keys
+id_*
+id.rsa*
+*.pem
+
+# Editor
+.idea/
